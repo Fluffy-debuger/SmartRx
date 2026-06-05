@@ -1,0 +1,51 @@
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+build/
+**/build/
+
+# APK / Bundle outputs
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.class
+out/
+
+# Environment Variables
+.env
+.env.*
+
+# Firebase
+google-services.json
+
+# Python Backend
+.pyenv/
+.env/
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+*.sqlite3
+
+# VS Code
+.vscode/
